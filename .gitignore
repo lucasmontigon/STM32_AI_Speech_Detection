@@ -1,0 +1,30 @@
+# --- Generated or downloaded: rebuilt by the scripts --------------------------
+__pycache__/
+*.pyc
+nucleo-kws/build/
+# created by nucleo-kws/setup_tflm.sh
+nucleo-kws/tflm/
+nucleo-kws/.tflite-micro-src/
+# created by nucleo-kws/setup_cmsis_dsp.sh
+nucleo-kws/cmsis_dsp/
+nucleo-kws/cmsis_core/
+phase2/results/_tmp.tflite
+
+# --- Large data files (GitHub refuses files over 100 MB) ----------------------
+# Speech Commands v2 (2.4 GB): download it again
+AI_speech_detection/Datasets.zip
+# 509 MB, input of AI_speech_detection/Training.py (version 1); keep a copy outside GitHub
+AI_speech_detection/kws_subset.npz
+# 165 MB, rebuilt by phase1/phase1/prepare_dataset.py
+phase1/phase1/features_v1.npz
+
+# --- Recordings of a third-party podcast (protected content, not to publish) --
+phase5/collecte/parole/
+
+# --- Personal voice recordings (kept locally, not published) ------------------
+# needed only to re-run phase5/finetune.py and phase4/record.py tests
+phase4/enregistrements/
+phase5/collecte/mots/
+
+# --- Demo: only the captioned version is published ----------------------------
+Lucas_KWS_demo_complete_v2.mp4

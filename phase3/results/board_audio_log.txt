@@ -1,0 +1,41 @@
+
+=== P
+=== PHASE 3 : audio -> MFCC -> reseau, sur NUCLEO-F446RE ===
+tables    : MFCC et clips generes pour tcnn_v_32_48_d2_k5_s2_s0
+entree    : scale x1e6 = 46009 (tables : 46009), zero_point = 5 (tables : 5)
+arene     : 5044 / 49152 octets
+horloge   : 180 MHz
+
+ #  | vrai     | carte    | PC       | entree int8 != PC | sortie ecart max | MFCC (cycles) | reseau (cycles)
+----+----------+----------+----------+-------------------+------------------+---------------+----------------
+  0 | yes      | yes      | yes      |     0 / 490 (max 0) |                0 |       4689719 |        1290311
+  1 | no       | no       | no       |     0 / 490 (max 0) |                0 |       4689863 |        1292097
+  2 | on       | on       | on       |     0 / 490 (max 0) |                0 |       4689736 |        1290907
+  3 | left     | left     | left     |     0 / 490 (max 0) |                0 |       4689556 |        1290964
+  4 | go       | go       | go       |     0 / 490 (max 0) |                0 |       4689826 |        1291552
+  5 | off      | off      | off      |     0 / 490 (max 0) |                0 |       4690152 |        1294387
+  6 | unknown  | unknown  | unknown  |     0 / 490 (max 0) |                0 |       4690042 |        1294940
+  7 | up       | up       | up       |     0 / 490 (max 0) |                0 |       4690088 |        1295415
+
+=== BILAN (8 clips) ===
+entree int8 identique au PC       : 8 / 8 clips (0 valeurs differentes au total, ecart max 0)
+sortie identique au PC (octet pres) : 8 / 8
+meme classe que le PC               : 8 / 8
+bonnes reponses                     : 8 / 8
+
+=== TEMPS ===
+MFCC d'une trame (moyenne)  :    95711 cycles (531.7 us)
+MFCC d'une trame (pire cas) :    95745 cycles (531.9 us)
+MFCC d'1 s (49 trames)      :  4689872 cycles (26054.8 us)   pire cas :  4690152 cycles (26056.4 us)
+reseau                      :  1292571 cycles (7180.9 us)
+total audio -> decision     :  5982443 cycles (33235.7 us)
+
+=== MFCC PAR ETAPE (moyenne par trame) ===
+fenetre      :   11259 cycles   11.9 %
+FFT          :   62576 cycles   66.2 %
+energie      :    3357 cycles    3.5 %
+filtres mel  :    6313 cycles    6.6 %
+log          :    6237 cycles    6.6 %
+DCT          :    4681 cycles    4.9 %
+(quantification int8 et appels : 1285 cycles par trame)
+=== FIN ===

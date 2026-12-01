@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "classes": [
+    "yes",
+    "no",
+    "up",
+    "down",
+    "left",
+    "right",
+    "on",
+    "off",
+    "stop",
+    "go",
+    "silence",
+    "unknown"
+  ],
+  "seed": 1234,
+  "split": "listes officielles",
+  "counts": {
+    "train": {
+      "mots-clés": 30769,
+      "unknown": 3077,
+      "silence": 3077,
+      "total (avec augmentation)": 73846
+    },
+    "val": {
+      "mots-clés": 3703,
+      "unknown": 371,
+      "silence": 371,
+      "total (avec augmentation)": 4445
+    },
+    "test": {
+      "mots-clés": 4074,
+      "unknown": 408,
+      "silence": 408,
+      "total (avec augmentation)": 4890
+    }
+  },
+  "mfcc": {
+    "sample_rate": 16000,
+    "clip_len": 16000,
+    "frame_len": 640,
+    "frame_step": 320,
+    "fft_len": 1024,
+    "n_mel": 40,
+    "f_min": 20.0,
+    "f_max": 4000.0,
+    "n_mfcc": 10,
+    "n_frames": 49
+  },
+  "augmentation": {
+    "shift_max_samples": 1600,
+    "noise_gain": [
+      0.0,
+      0.1
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "arch": "tcnn_v_32_48_d2_k5_s2",
+  "seed": 0,
+  "features": "features_v1.npz + phase5/collecte",
+  "params": 27148,
+  "base_run": "phase1/phase1/runs_v/tcnn_v_32_48_d2_k5_s2_s0",
+  "epochs_run": 11,
+  "best_epoch": 7,
+  "train_seconds": 66.4,
+  "val_acc_float": 0.9460614919662476,
+  "test_acc_float": 0.9286298568507158,
+  "test_recall_float": {
+    "yes": 0.9737470167064439,
+    "no": 0.9530864197530864,
+    "up": 0.9035294117647059,
+    "down": 0.9137931034482759,
+    "left": 0.9441747572815534,
+    "right": 0.9494949494949495,
+    "on": 0.9217171717171717,
+    "off": 0.945273631840796,
+    "stop": 0.9343065693430657,
+    "go": 0.9029850746268657,
+    "silence": 0.9803921568627451,
+    "unknown": 0.821078431372549
+  },
+  "recipe": {
+    "lr": 0.0002,
+    "batch": 64,
+    "max_epochs": 15,
+    "patience": 4,
+    "hop_train": 4000,
+    "val_fraction": 0.2,
+    "gain": [
+      0.6,
+      1.4
+    ]
+  },
+  "collecte": [
+    {
+      "categorie": "parole",
+      "fichier": "podcast_sport_2_20261125_151436.wav",
+      "minutes": 5.1,
+      "clips_train": 964,
+      "clips_val": 121
+    },
+    {
+      "categorie": "parole",
+      "fichier": "podcast_sport_3_20261125_153007.wav",
+      "minutes": 0.53,
+      "clips_train": 89,
+      "clips_val": 11
+    },
+    {
+      "categorie": "parole",
+      "fichier": "podcast_sport_3_20261125_153523.wav",
+      "minutes": 5.09,
+      "clips_train": 971,
+      "clips_val": 121
+    },
+    {
+      "categorie": "parole",
+      "fichier": "podcast_sport_4_20261125_155122.wav",
+      "minutes": 5.09,
+      "clips_train": 970,
+      "clips_val": 121
+    },
+    {
+      "categorie": "bruit",
+      "fichier": "piece_calme_20261125_155459.wav",
+      "minutes": 3.06,
+      "clips_train": 579,
+      "clips_val": 72
+    }
+  ],
+  "mots": [
+    {
+      "mot": "down",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "go",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "left",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "no",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "off",
+      "train": 14,
+      "val": 3,
+      "variantes": 10
+    },
+    {
+      "mot": "on",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "right",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "stop",
+      "train": 6,
+      "val": 2,
+      "variantes": 10
+    },
+    {
+      "mot": "up",
+      "train": 11,
+      "val": 3,
+      "variantes": 10
+    },
+    {
+      "mot": "yes",
+      "train": 7,
+      "val": 2,
+      "variantes": 10
+    }
+  ],
+  "avant": {
+    "test_acc": 0.9220858895705522,
+    "test_kw_acc": 0.9302896416298478,
+    "new_val_acc": 0.289237668161435,
+    "new_false_accept": 0.2914798206278027,
+    "new_false_words": {
+      "up": 4,
+      "left": 17,
+      "right": 4,
+      "on": 1,
+      "off": 25,
+      "stop": 77,
+      "go": 2
+    },
+    "phase4_words": "19/20",
+    "phase4_words_errors": [
+      "off->up"
+    ],
+    "words_val": "20/22",
+    "words_val_errors": [
+      "go->no",
+      "up->unknown"
+    ]
+  },
+  "apres": {
+    "test_acc": 0.9286298568507158,
+    "test_kw_acc": 0.9342169857633775,
+    "new_val_acc": 0.9955156950672646,
+    "new_false_accept": 0.0,
+    "new_false_words": {},
+    "phase4_words": "19/20",
+    "phase4_words_errors": [
+      "off->up"
+    ],
+    "words_val": "22/22",
+    "words_val_errors": []
+  },
+  "test_acc_int8": 0.9280163599182004,
+  "test_recall_int8": {
+    "yes": 0.9761336515513126,
+    "no": 0.9604938271604938,
+    "up": 0.9105882352941177,
+    "down": 0.9113300492610837,
+    "left": 0.941747572815534,
+    "right": 0.9545454545454546,
+    "on": 0.9217171717171717,
+    "off": 0.9378109452736318,
+    "stop": 0.9245742092457421,
+    "go": 0.9029850746268657,
+    "silence": 0.9754901960784313,
+    "unknown": 0.8186274509803921
+  },
+  "int8_float_agreement": 0.9887525562372188,
+  "tflite_int8_bytes": 37176,
+  "tflite_float32_bytes": 111988,
+  "macs": 418176
+}

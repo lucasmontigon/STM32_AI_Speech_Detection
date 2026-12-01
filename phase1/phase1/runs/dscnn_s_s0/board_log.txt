@@ -1,0 +1,59 @@
+
+==��
+=== KWS int8 sur NUCLEO-F446RE (TFLite Micro + CMSIS-NN) ===
+run       : dscnn_s_s0
+modele    : 49272 octets
+arene     : 22820 / 49152 octets utilises
+entree    : scale x1e6 = 46009 (attendu 46009), zero_point = 5 (attendu 5)
+horloge   : 180 MHz
+
+ #  | vrai     | carte    | PC       | ecart max | cycles
+----+----------+----------+----------+-----------+--------
+  0 | yes      | yes      | yes      |         0 | 12880046
+  1 | off      | off      | off      |         0 | 12883562
+  2 | down     | down     | down     |         0 | 12882216
+  3 | off      | off      | off      |         0 | 12879472
+  4 | silence  | silence  | silence  |         0 | 12883487
+  5 | yes      | yes      | yes      |         0 | 12882961
+  6 | on       | on       | on       |         0 | 12882784
+  7 | left     | left     | left     |         0 | 12882798
+  8 | yes      | yes      | yes      |         0 | 12882916
+  9 | silence  | silence  | silence  |         0 | 12883421
+ 10 | no       | no       | no       |         0 | 12880478
+ 11 | down     | down     | down     |         0 | 12881565
+ 12 | stop     | stop     | stop     |         0 | 12882334
+ 13 | silence  | silence  | silence  |         0 | 12883619
+ 14 | unknown  | unknown  | unknown  |         0 | 12882837
+ 15 | unknown  | unknown  | unknown  |         0 | 12882758
+ 16 | unknown  | unknown  | unknown  |         0 | 12882882
+ 17 | off      | off      | off      |         0 | 12882947
+ 18 | yes      | yes      | yes      |         0 | 12878170
+ 19 | right    | right    | right    |         0 | 12881156
+
+=== BILAN ===
+sorties identiques au PC (octet pres) : 20 / 20
+meme classe que le PC                 : 20 / 20
+bonnes reponses                       : 20 / 20
+cycles par inference : moy 12882120, min 12878170, max 12883619
+temps moyen          : 71567 us a 180 MHz
+
+=== PROFIL PAR COUCHE (moyenne sur 20 inferences) ===
+ #  | operation          | forme            |   MACs  |  cycles  |   %   | cycles/MAC
+----+--------------------+------------------+---------+----------+-------+-----------
+  0 | CONV_2D            | 10x4, 1->64 ch   |  320000 |  1582271 |  12.2 |    4.94
+  1 | DEPTHWISE_CONV_2D  | dw 3x3, 64 ch    |   72000 |   829815 |   6.4 |   11.52
+  2 | CONV_2D            | 1x1, 64->64 ch   |  512000 |  1507817 |  11.7 |    2.94
+  3 | DEPTHWISE_CONV_2D  | dw 3x3, 64 ch    |   72000 |   829813 |   6.4 |   11.52
+  4 | CONV_2D            | 1x1, 64->64 ch   |  512000 |  1507809 |  11.7 |    2.94
+  5 | DEPTHWISE_CONV_2D  | dw 3x3, 64 ch    |   72000 |   829817 |   6.4 |   11.52
+  6 | CONV_2D            | 1x1, 64->64 ch   |  512000 |  1507815 |  11.7 |    2.94
+  7 | DEPTHWISE_CONV_2D  | dw 3x3, 64 ch    |   72000 |   829835 |   6.4 |   11.52
+  8 | CONV_2D            | 1x1, 64->64 ch   |  512000 |  1507806 |  11.7 |    2.94
+  9 | MEAN               | 64               |       0 |  1936272 |  15.0 |     -
+ 10 | FULLY_CONNECTED    | 64->12           |     768 |     4323 |   0.0 |    5.62
+ 11 | SOFTMAX            | 12               |       0 |     7049 |   0.0 |     -
+----+--------------------+------------------+---------+----------+-------+-----------
+    | somme des couches                     | 2656768 | 12880442 |       |
+    | surcout interpreteur                  |         |     1678 |       |
+    | total Invoke()                        |         | 12882120 |       |    4.84
+=== FIN ===

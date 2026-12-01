@@ -1,0 +1,89 @@
+{
+  "kinds": {
+    "conv": {
+      "features": [
+        "macs",
+        "outputs",
+        "positions"
+      ],
+      "coef": [
+        2.3075475273549766,
+        88.84986645472176,
+        605.2172306984821
+      ],
+      "n_points": 13
+    },
+    "conv_1x1": {
+      "features": [
+        "macs",
+        "outputs"
+      ],
+      "coef": [
+        2.2440537109375005,
+        44.85703124999996
+      ],
+      "n_points": 2
+    },
+    "dw": {
+      "features": [
+        "macs",
+        "outputs"
+      ],
+      "coef": [
+        11.615009082964217,
+        0.0
+      ],
+      "n_points": 2
+    },
+    "fc": {
+      "features": [
+        "macs",
+        "outputs"
+      ],
+      "coef": [
+        2.811691732901964,
+        179.43422453021856
+      ],
+      "n_points": 4
+    },
+    "pool": {
+      "features": [
+        "inputs",
+        "outputs"
+      ],
+      "coef": [
+        9.819700112183522,
+        0.0
+      ],
+      "n_points": 5
+    },
+    "mean": {
+      "features": [
+        "inputs"
+      ],
+      "coef": [
+        246.66746970989686
+      ],
+      "n_points": 4
+    },
+    "softmax": {
+      "features": [
+        "const"
+      ],
+      "coef": [
+        7300.142857142857
+      ],
+      "n_points": 1
+    },
+    "reshape": {
+      "features": [
+        "const"
+      ],
+      "coef": [
+        846.76555537152
+      ],
+      "n_points": 2
+    }
+  },
+  "overhead": 1230.2857142857142
+}

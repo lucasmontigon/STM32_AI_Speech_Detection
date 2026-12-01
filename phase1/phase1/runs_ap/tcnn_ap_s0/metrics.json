@@ -1,0 +1,63 @@
+{
+  "seed": 0,
+  "features": "features_v1.npz",
+  "epochs_run": 24,
+  "best_epoch": 16,
+  "val_acc_float": 0.9280089735984802,
+  "recipe": {
+    "lr": 0.001,
+    "batch": 64,
+    "max_epochs": 50,
+    "patience": 8,
+    "bn_momentum": 0.9
+  },
+  "arch": "tcnn_ap",
+  "params": 16780,
+  "train_seconds": 0.0,
+  "test_acc_float": 0.9124744376278119,
+  "weights_from": "runs/tcnn_s0",
+  "float_max_abs_diff_vs_src": 0.0,
+  "test_acc_int8": 0.9083844580777096,
+  "test_recall_int8": {
+    "yes": 0.9594272076372315,
+    "no": 0.9333333333333333,
+    "up": 0.9152941176470588,
+    "down": 0.9137931034482759,
+    "left": 0.9296116504854369,
+    "right": 0.9444444444444444,
+    "on": 0.9267676767676768,
+    "off": 0.9303482587064676,
+    "stop": 0.9075425790754258,
+    "go": 0.8955223880597015,
+    "silence": 0.8627450980392157,
+    "unknown": 0.7818627450980392
+  },
+  "int8_float_agreement": 0.9838445807770961,
+  "tflite_int8_bytes": 26208,
+  "tflite_float32_bytes": 69932,
+  "macs": 251136,
+  "board": {
+    "run_name": "tcnn_ap_s0",
+    "model_bytes": 26208,
+    "arena_used_bytes": 4804,
+    "exact_outputs": 20,
+    "n_tests": 20,
+    "correct": 17,
+    "cycles_avg": 873579,
+    "cycles_min": 870173,
+    "cycles_max": 874883,
+    "overhead_cycles": 1186,
+    "error": null,
+    "flash_bytes": 163096,
+    "ram_static_bytes": 57812,
+    "latency_ms": 4.853,
+    "valid": true,
+    "within_budget": true,
+    "budget": {
+      "ms": 20.0,
+      "arena": 40960,
+      "model": 262144
+    },
+    "measured_at": "2026-11-20 16:24"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "input": {
+    "scale": 0.046009089797735214,
+    "zero_point": 5
+  },
+  "output": {
+    "scale": 0.00390625,
+    "zero_point": -128
+  },
+  "classes": [
+    "yes",
+    "no",
+    "up",
+    "down",
+    "left",
+    "right",
+    "on",
+    "off",
+    "stop",
+    "go",
+    "silence",
+    "unknown"
+  ]
+}

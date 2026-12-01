@@ -1,0 +1,33 @@
+{
+  "tables_for": "tcnn_v_32_48_d2_k5_s2_s0",
+  "arena_used_bytes": 5044,
+  "input_exact_clips": 8,
+  "n_clips": 8,
+  "input_values_different": 0,
+  "input_max_diff": 0,
+  "output_exact": 8,
+  "same_class_as_pc": 8,
+  "correct": 8,
+  "mfcc_frame_cycles": 95711,
+  "mfcc_frame_cycles_max": 95745,
+  "mfcc_clip_cycles": 4689872,
+  "net_cycles": 1292571,
+  "total_cycles": 5982443,
+  "error": null,
+  "mfcc_stage_cycles_per_frame": {
+    "fenetre": 11259,
+    "FFT": 62576,
+    "energie": 3357,
+    "filtres mel": 6313,
+    "log": 6237,
+    "DCT": 4681
+  },
+  "flash_bytes": 444936,
+  "ram_static_bytes": 67084,
+  "run": "tcnn_v_32_48_d2_k5_s2_s0",
+  "mfcc_frame_ms": 0.532,
+  "mfcc_clip_ms": 26.055,
+  "net_ms": 7.181,
+  "total_ms": 33.236,
+  "measured_at": "2026-11-25 11:32"
+}

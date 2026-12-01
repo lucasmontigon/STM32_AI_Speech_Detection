@@ -1,0 +1,55 @@
+
+=== �
+=== KWS int8 sur NUCLEO-F446RE (TFLite Micro + CMSIS-NN) ===
+run       : tcnn_v_32_48_d2_k5_s2_s0
+modele    : 37176 octets
+arene     : 5044 / 49152 octets utilises
+entree    : scale x1e6 = 46009 (attendu 46009), zero_point = 5 (attendu 5)
+horloge   : 180 MHz
+
+ #  | vrai     | carte    | PC       | ecart max | cycles
+----+----------+----------+----------+-----------+--------
+  0 | yes      | yes      | yes      |         0 | 1290399
+  1 | off      | off      | off      |         0 | 1295023
+  2 | down     | down     | down     |         0 | 1294994
+  3 | off      | off      | off      |         0 | 1293285
+  4 | silence  | silence  | silence  |         0 | 1295672
+  5 | yes      | yes      | yes      |         0 | 1291564
+  6 | on       | on       | on       |         0 | 1294987
+  7 | left     | left     | left     |         0 | 1290959
+  8 | yes      | yes      | yes      |         0 | 1292751
+  9 | silence  | silence  | silence  |         0 | 1295566
+ 10 | no       | no       | no       |         0 | 1290987
+ 11 | down     | down     | down     |         0 | 1291576
+ 12 | stop     | stop     | stop     |         0 | 1289246
+ 13 | silence  | silence  | silence  |         0 | 1295476
+ 14 | unknown  | unknown  | unknown  |         0 | 1295087
+ 15 | unknown  | unknown  | unknown  |         0 | 1295070
+ 16 | unknown  | unknown  | unknown  |         0 | 1295005
+ 17 | off      | off      | off      |         0 | 1293866
+ 18 | yes      | yes      | yes      |         0 | 1289823
+ 19 | right    | right    | right    |         0 | 1292088
+
+=== BILAN ===
+sorties identiques au PC (octet pres) : 20 / 20
+meme classe que le PC                 : 20 / 20
+bonnes reponses                       : 20 / 20
+cycles par inference : moy 1293171, min 1289246, max 1295672
+temps moyen          : 7184 us a 180 MHz
+
+=== PROFIL PAR COUCHE (moyenne sur 20 inferences) ===
+ #  | operation          | forme            |   MACs  |  cycles  |   %   | cycles/MAC
+----+--------------------+------------------+---------+----------+-------+-----------
+  0 | RESHAPE            | 49x1x10          |       0 |      893 |   0.0 |     -
+  1 | CONV_2D            | 5x1, 10->32 ch   |   40000 |   175365 |  13.5 |    4.38
+  2 | CONV_2D            | 5x1, 32->32 ch   |  128000 |   382359 |  29.5 |    2.98
+  3 | CONV_2D            | 5x1, 32->48 ch   |   99840 |   296743 |  22.9 |    2.97
+  4 | CONV_2D            | 5x1, 48->48 ch   |  149760 |   419447 |  32.4 |    2.80
+  5 | AVERAGE_POOL_2D    | 1x1x48           |       0 |     7441 |   0.5 |     -
+  6 | FULLY_CONNECTED    | 48->12           |     576 |     3758 |   0.2 |    6.52
+  7 | SOFTMAX            | 12               |       0 |     5979 |   0.4 |     -
+----+--------------------+------------------+---------+----------+-------+-----------
+    | somme des couches                     |  418176 |  1291985 |       |
+    | surcout interpreteur                  |         |     1186 |       |
+    | total Invoke()                        |         |  1293171 |       |    3.09
+=== FIN ===

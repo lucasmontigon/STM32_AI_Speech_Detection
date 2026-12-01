@@ -1,0 +1,12 @@
+{
+ "categorie": "bruit",
+ "nom": "piece_calme",
+ "note": "",
+ "date": "2026-11-25 15:54",
+ "duree_s": 183.34,
+ "paquets_envoyes": 9167,
+ "paquets_perdus": 0,
+ "paquets_corrompus": 0,
+ "retards_carte": 0,
+ "niveau_dbfs": -37.8
+}

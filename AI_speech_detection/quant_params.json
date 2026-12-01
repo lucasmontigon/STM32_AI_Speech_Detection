@@ -1,0 +1,26 @@
+{
+  "input": {
+    "scale": 0.05724109709262848,
+    "zero_point": 3,
+    "shape": [
+      1,
+      49,
+      10,
+      1
+    ]
+  },
+  "output": {
+    "scale": 0.00390625,
+    "zero_point": -128,
+    "shape": [
+      1,
+      4
+    ]
+  },
+  "classes": [
+    "yes",
+    "no",
+    "silence",
+    "unknown"
+  ]
+}
