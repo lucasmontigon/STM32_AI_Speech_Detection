@@ -169,13 +169,9 @@ Pour réentraîner, mesurer ou refaire le fine-tuning, voir le README de chaque 
 - **Comparaison avec les publications indicative** : même tâche à 12 classes et même découpage par locuteur, mais pas exactement le protocole de MLPerf Tiny.
 
 ## Références
-
-- P. Warden, *Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition*, 2018. [arXiv:1804.03209](https://arxiv.org/abs/1804.03209)
-- Y. Zhang et al., *Hello Edge: Keyword Spotting on Microcontrollers*, 2017. [arXiv:1711.07128](https://arxiv.org/abs/1711.07128)
-- C. Banbury et al., *MLPerf Tiny Benchmark*, 2021. [arXiv:2106.07597](https://arxiv.org/abs/2106.07597)
 - [TensorFlow Lite Micro](https://github.com/tensorflow/tflite-micro), [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN), [CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP)
 - STMicroelectronics, *RM0390 — STM32F446xx Reference Manual*.
 
 ---
 
-**Auteur :** Lucas Montigon — ingénieur systèmes embarqués (Polytech Grenoble, IESE).
+**Auteur :** Lucas Montigon — ingénieur systèmes embarqués
